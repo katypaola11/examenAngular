@@ -1,0 +1,23 @@
+<div class="relative overflow-x-auto">
+  <table class="w-full text-sm text-left text-gray-500">
+    <thead class="text-xs text-gray-700 uppercase bg-gray-50">
+      <tr>
+        <th class="px-6 py-3">Nombre</th>
+        <th class="px-6 py-3">Curso</th>
+        <th class="px-6 py-3">Materia</th>
+        <th class="px-6 py-3">Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let curso of cursos" class="bg-white border-b">
+        <td class="px-6 py-4">{{ curso.nombre }}</td>
+        <td class="px-6 py-4">{{ curso.curso }}</td>
+        <td class="px-6 py-4">{{ curso.materia }}</td>
+        <td class="px-6 py-4">
+          <button class="text-blue-500 hover:underline" [routerLink]="['/cursos', curso.id]">Actualizar</button>
+          <button class="text-red-500 hover:underline ml-4" (click)="eliminar(curso.id)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

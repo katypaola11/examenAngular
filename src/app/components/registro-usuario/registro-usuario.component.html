@@ -1,0 +1,68 @@
+<form [formGroup]="registroForm" (ngSubmit)="registrar()"
+    class="max-w-md mx-auto bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg">
+
+    <div class="mb-6">
+        <label for="nombre" class="block mb-2 text-sm font-semibold text-gray-700 dark:text-gray-200">Nombre</label>
+        <input formControlName="nombre" name="nombre" type="text" id="nombre"
+            class="w-full p-3 text-gray-900 dark:text-gray-100 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            required />
+        <div *ngIf="registroForm.get('nombre')?.invalid && registroForm.get('nombre')?.touched"
+            class="mt-1 text-sm text-red-600">
+            El nombre es obligatorio
+        </div>
+    </div>
+
+    <div class="mb-6">
+        <label for="profesion"
+            class="block mb-2 text-sm font-semibold text-gray-700 dark:text-gray-200">Profesión</label>
+        <input formControlName="profesion" name="profesion" type="text" id="profesion"
+            class="w-full p-3 text-gray-900 dark:text-gray-100 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            required />
+        <div *ngIf="registroForm.get('profesion')?.invalid && registroForm.get('profesion')?.touched"
+            class="mt-1 text-sm text-red-600">
+            La profesión es obligatoria
+        </div>
+    </div>
+
+    <div class="mb-6">
+        <label for="nacimiento" class="block mb-2 text-sm font-semibold text-gray-700 dark:text-gray-200">Fecha de
+            Nacimiento</label>
+        <input formControlName="fechaNacimiento" name="fechaNacimiento" type="date" id="nacimiento"
+            class="w-full p-3 text-gray-900 dark:text-gray-100 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            required />
+        <div *ngIf="registroForm.get('fechaNacimiento')?.invalid && registroForm.get('fechaNacimiento')?.touched"
+            class="mt-1 text-sm text-red-600">
+            La fecha es obligatoria
+        </div>
+    </div>
+
+    <div class="mb-6">
+        <label for="email" class="block mb-2 text-sm font-semibold text-gray-700 dark:text-gray-200">Correo
+            Electrónico</label>
+        <input formControlName="email" name="email" type="email" id="email" placeholder="name@flowbite.com"
+            class="w-full p-3 text-gray-900 dark:text-gray-100 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            required />
+        <div *ngIf="registroForm.get('email')?.invalid && registroForm.get('email')?.touched"
+            class="mt-1 text-sm text-red-600">
+            Email incorrecto
+        </div>
+    </div>
+
+    <div class="mb-8">
+        <label for="password"
+            class="block mb-2 text-sm font-semibold text-gray-700 dark:text-gray-200">Contraseña</label>
+        <input formControlName="password" name="password" type="password" id="password"
+            class="w-full p-3 text-gray-900 dark:text-gray-100 bg-gray-100 dark:bg-gray-700 border border-gray-300 dark:border-gray-600 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            required />
+        <div *ngIf="registroForm.get('password')?.invalid && registroForm.get('password')?.touched"
+            class="mt-1 text-sm text-red-600">
+            Contraseña mínimo 6 caracteres
+        </div>
+    </div>
+
+    <button type="submit"
+        class="w-full bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-300 text-white font-semibold rounded-lg px-6 py-3 transition-colors duration-200">
+        Registrar
+    </button>
+
+</form>

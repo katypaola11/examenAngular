@@ -1,0 +1,28 @@
+{
+  "usuarios": [
+    {
+      "id": "bfaa",
+      "nombre": "katy",
+      "profesion": "Desarrollo de software",
+      "fechaNacimiento": "2000-01-11",
+      "email": "kp@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "0d93",
+      "nombre": "juan",
+      "profesion": "estetica",
+      "fechaNacimiento": "1999-02-01",
+      "email": "juan@gmail.com",
+      "password": "147852"
+    },
+    {
+      "id": "0c34",
+      "nombre": "Luis ",
+      "profesion": "plomero",
+      "fechaNacimiento": "1995-03-01",
+      "email": "lp@gmail.com",
+      "password": "123456"
+    }
+  ]
+}
