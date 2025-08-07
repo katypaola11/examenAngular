@@ -3,6 +3,7 @@ import { CursoService } from '../../servicios/curso.service';
 import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 import { CommonModule } from '@angular/common';
+import { NombrePipe } from '../../pipes/nombre.pipe';
 
 @Component({
   selector: 'app-formulario-curso',
@@ -22,8 +23,10 @@ export class FormularioCursoComponent {
   agregarCliente(formulario: any) {
     if (formulario.valid) {
       this.servicioCurso.guardarCliente(formulario.value).subscribe(() => {
-        this.router.navigate(['/cursos']); // Redirige a la tabla después de guardar
+        this.router.navigate(['/cursos']); 
       });
     }
   }
+
+  
 }

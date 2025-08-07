@@ -31,6 +31,14 @@
       "fechaNacimiento": "2010-01-11",
       "email": "jp@gmail.com",
       "password": "123456"
+    },
+    {
+      "id": "978c",
+      "nombre": "karina",
+      "profesion": "abogada",
+      "fechaNacimiento": "2000-11-01",
+      "email": "kr@gmail.com",
+      "password": "123456"
     }
   ]
 }
